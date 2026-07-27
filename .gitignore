@@ -1,0 +1,21 @@
+# ---- Large generated data (reproducible via src/01_generate_data.py) ----
+data/raw/
+data/processed/
+# Keep the small browsable samples and the Power BI extracts:
+!data/sample/
+!powerbi/data/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

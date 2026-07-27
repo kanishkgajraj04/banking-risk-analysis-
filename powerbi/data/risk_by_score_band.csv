@@ -1,0 +1,6 @@
+score_band,customers,default_rate_pct
+300-579 (Poor),7918,48.95
+580-669 (Fair),20886,19.99
+670-739 (Good),15362,7.55
+740-799 (Very Good),5872,2.66
+800-900 (Excellent),1773,0.68

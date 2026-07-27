@@ -1,0 +1,5 @@
+risk_segment,customers,default_rate_pct,segment_exposure,avg_credit_score,avg_dti
+Low,7207,6.08,16407436000.0,716,0.33
+Medium,24448,11.99,18235382000.0,657,0.234
+High,13373,17.45,11535148000.0,681,0.592
+Very High,6853,53.64,4554834000.0,565,0.586

@@ -1,0 +1,5 @@
+risk_segment,customers,default_rate,avg_credit_score,avg_dti,avg_utilization,avg_income,avg_late_payments
+Low,7207,0.061,716.043,0.33,0.311,1058245.914,0.315
+Medium,24448,0.12,656.571,0.234,0.208,419228.019,0.364
+High,13373,0.175,681.104,0.592,0.593,476164.354,0.522
+Very High,6853,0.536,564.62,0.586,0.559,358797.505,2.928
