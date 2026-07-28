@@ -98,38 +98,6 @@ rule-based version of the K-Means segmentation in `src/03_segmentation.py`.
 
 ---
 
-## Repository structure
-
-```
-banking-risk-analytics/
-├── README.md
-├── requirements.txt
-├── run_all.sh                      # run the whole pipeline
-├── src/
-│   ├── 01_generate_data.py         # synthesise 1M+ transactions
-│   ├── 02_clean_data.py            # dedup, outliers, features
-│   ├── 03_segmentation.py          # K-Means → 4 risk segments
-│   ├── 04_train_model.py           # Logistic Regression + metrics/figures
-│   └── 05_export_powerbi.py        # aggregate CSVs for Power BI
-├── sql/
-│   ├── 01_schema.sql               # tables + indexes
-│   ├── 02_data_cleaning.sql        # SQL cleaning (mirrors 02_clean_data.py)
-│   ├── 03_segmentation.sql         # rule-based risk scorecard
-│   └── 04_risk_analysis.sql        # analytical views for Power BI
-├── powerbi/
-│   ├── README.md                   # dashboard build guide + DAX
-│   └── data/                       # pre-aggregated extracts (committed)
-├── reports/
-│   ├── model_metrics.md            # headline metrics + classification report
-│   ├── segment_profile.csv
-│   └── figures/                    # ROC, confusion matrix, importance, segments
-└── data/
-    └── sample/                     # small browsable samples (committed)
-```
-
-> The full `data/raw/` and `data/processed/` files are **not committed** (the
-> raw ledger is ~50 MB and fully reproducible). Run the pipeline to regenerate
-> them; small samples live in `data/sample/`.
 
 ---
 
