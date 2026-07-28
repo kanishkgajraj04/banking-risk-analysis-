@@ -83,20 +83,6 @@ Full numbers live in [`reports/model_metrics.md`](reports/model_metrics.md).
 
 ---
 
-## Tech stack
-
-| Layer | Tool |
-|---|---|
-| Data engineering / cleaning / segmentation | **MySQL 8** (`sql/`) |
-| Feature engineering & ML | **Python** — pandas, scikit-learn (`src/`) |
-| Model | **Logistic Regression** |
-| BI / visualisation | **Power BI** (`powerbi/`) |
-
-The SQL and Python paths are intentionally parallel: `sql/02_data_cleaning.sql`
-mirrors `src/02_clean_data.py`, and `sql/03_segmentation.sql` gives an auditable,
-rule-based version of the K-Means segmentation in `src/03_segmentation.py`.
-
----
 
 
 ---
